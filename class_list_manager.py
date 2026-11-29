@@ -25,6 +25,7 @@ def sort_names(name):
 
 
 # Ayan - Task 8: remove_duplicates
+
 def remove_duplicates(names):
     new_names = []
     for name in names:
