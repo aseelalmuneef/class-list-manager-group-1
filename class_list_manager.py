@@ -23,14 +23,14 @@ def sort_names(name):
     return sorted(name)
 
 
-# Ayan - Task 6: to_upper
+# Ayan - Task 4: to_upper
 def to_upper(names):
     new_names = []
     for name in names:
         new_names.append(name.upper())
     return new_names
 
-# Ayan - Task 8: remove_duplicates
+# Ayan - Task 5: remove_duplicates
 def remove_duplicates(names):
     new_names = []
     for name in names:
