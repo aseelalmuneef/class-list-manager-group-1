@@ -18,6 +18,18 @@ def search_name(names, name):
     else:
         return False
 
+# Alulu - Task 3: sort_names
+def sort_names(name):
+    return sorted(name)
+
+
+# Ayan - Task 6: to_upper
+def to_upper(names):
+    new_names = []
+    for name in names:
+        new_names.append(name.upper())
+    return new_names
+
 # Ayan - Task 8: remove_duplicates
 def remove_duplicates(names):
     new_names = []
@@ -26,10 +38,6 @@ def remove_duplicates(names):
             new_names.append(name)
     return new_names
 
-
-# Alulu - Task 3: sort_names
-def sort_names(name):
-    return sorted(name)
 
 
 
@@ -44,8 +52,10 @@ def main():
     print("Number of names:", count_names(names))
     search = input("Enter a name to search: ")
     print("Name found:", search_name(names, search))
-    print("Names without duplicates: ", remove_duplicates(names))
     print("Names in alphabetical order:", sort_names(names))
+    print("Names in uppercase:", to_upper(names))
+    print("Names without duplicates: ", remove_duplicates(names))
+    
     
 
 main()
