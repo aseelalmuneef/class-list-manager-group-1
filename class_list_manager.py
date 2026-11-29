@@ -18,20 +18,20 @@ def search_name(names, name):
     else:
         return False
 
-
-# Alulu - Task 3: sort_names
-def sort_names(name):
-    return sorted(name)
-
-
 # Ayan - Task 8: remove_duplicates
-
 def remove_duplicates(names):
     new_names = []
     for name in names:
         if name not in new_names:
             new_names.append(name)
     return new_names
+
+
+# Alulu - Task 3: sort_names
+def sort_names(name):
+    return sorted(name)
+
+
 
 
 # ===== Each student adds her function ABOVE this line =====
@@ -44,7 +44,8 @@ def main():
     print("Number of names:", count_names(names))
     search = input("Enter a name to search: ")
     print("Name found:", search_name(names, search))
-    print("Names in alphabetical order:", sort_names(names))
     print("Names without duplicates: ", remove_duplicates(names))
+    print("Names in alphabetical order:", sort_names(names))
+    
 
 main()
