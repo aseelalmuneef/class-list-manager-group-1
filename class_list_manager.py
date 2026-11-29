@@ -42,7 +42,9 @@ def main():
 
     print("Number of names:", count_names(names))
     
-    # Other students will add their function calls here
+    search = input("Enter a name to search: ")
+    print("Name found:", search_name(names, search))
+    
     print("Names in alphabetical order:", sort_names(names))
     print("Names without duplicates:", remove_duplicates(names))
 
